@@ -1,0 +1,17 @@
+# Ignore virtual environments
+python_env/
+.venv/
+venv/
+venv311/
+freshenv/
+py310env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
